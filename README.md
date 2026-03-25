@@ -1,8 +1,8 @@
-# 📍 Location Finder Bot
+#  Location Finder Bot
 
 This Telegram bot helps users find nearby places based on their location.
 
-## 🔎 Features:
+##  Features:
 The bot can find:
 
 - 🍽 Restaurants
@@ -11,19 +11,19 @@ The bot can find:
 - ⛽ Fuel Stations
 - 🛍 Stores / Supermarkets
 
-## ⚙️ Technologies:
+##  Technologies:
 - Python 3
 - Telebot (pyTelegramBotAPI)
 - OpenStreetMap API
 
-## 🚀 How it works:
+##  How it works:
 1. User sends /start
 2. Shares location 📍
 3. Selects category
 4. Bot returns nearby places
 
-## 👨‍💻 Author:
+##  Author:
 JAMOLIDDIN
 
-## 📌 Note:
+##  Note:
 Add your BOT_TOKEN in the code before running the bot.
